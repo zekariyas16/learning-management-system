@@ -1,0 +1,9 @@
+node_modules/
+.env
+
+# Logs
+*.log
+
+# Build folders
+dist/
+build/
